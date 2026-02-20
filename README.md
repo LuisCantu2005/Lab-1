@@ -152,7 +152,7 @@ Si quieres aprender más sobre React y las tecnologías usadas en este proyecto,
 
 ## Autor
 
-Proyecto educativo - Lab 1
+**Luis Eduardo Cantu Leyva A00840016**
 
 ---
 
